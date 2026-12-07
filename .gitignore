@@ -1,0 +1,8 @@
+/build/
+/dist/
+/target/
+/nbproject/private/
+*.class
+*.log
+.env
+/gitignore-backup*/
